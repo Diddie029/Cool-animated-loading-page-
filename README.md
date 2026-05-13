@@ -1,1 +1,1 @@
-## A simple cool-Animated Loading Page
+## A-simple-cool-Animated Loading Page
